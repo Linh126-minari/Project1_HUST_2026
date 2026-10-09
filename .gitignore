@@ -1,0 +1,11 @@
+# Bỏ qua JRE runtime đóng gói kèm
+data/reference/FROGAncestryCalc/jre7/
+
+# Bỏ qua file nhị phân và script chạy Java
+data/reference/FROGAncestryCalc/*.jar
+data/reference/FROGAncestryCalc/*.bat
+data/reference/FROGAncestryCalc/*.sh
+
+# Bỏ qua log và thư mục output tự sinh
+data/reference/FROGAncestryCalc/log/
+data/reference/FROGAncestryCalc/output/
