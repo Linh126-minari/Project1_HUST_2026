@@ -9,3 +9,15 @@ data/reference/FROGAncestryCalc/*.sh
 # Bỏ qua log và thư mục output tự sinh
 data/reference/FROGAncestryCalc/log/
 data/reference/FROGAncestryCalc/output/
+
+# Bỏ qua file tạm, chỉ mục tabix và log PLINK
+*.tbi
+*.log
+*.nosex
+data/*.log
+data/*.nosex
+
+# Bỏ qua VCF trung gian
+data/raw_vcf/
+data/merged_55.vcf.gz*
+data/annotated_55.vcf.gz*

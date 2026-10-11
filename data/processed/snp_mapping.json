@@ -1,0 +1,222 @@
+{
+  "rs798443": {
+    "coord": "2:7968275",
+    "counted_allele": "G"
+  },
+  "rs1876482": {
+    "coord": "2:17362568",
+    "counted_allele": "A"
+  },
+  "rs1834619": {
+    "coord": "2:17901485",
+    "counted_allele": "A"
+  },
+  "rs3827760": {
+    "coord": "2:109513601",
+    "counted_allele": "G"
+  },
+  "rs260690": {
+    "coord": "2:109579738",
+    "counted_allele": "C"
+  },
+  "rs6754311": {
+    "coord": "2:136707982",
+    "counted_allele": "T"
+  },
+  "rs10497191": {
+    "coord": "2:158667217",
+    "counted_allele": "T"
+  },
+  "rs174570": {
+    "coord": "11:61597212",
+    "counted_allele": "T"
+  },
+  "rs1079597": {
+    "coord": "11:113296286",
+    "counted_allele": "T"
+  },
+  "rs4411548": {
+    "coord": "17:40658533",
+    "counted_allele": "T"
+  },
+  "rs2593595": {
+    "coord": "17:41056245",
+    "counted_allele": "G"
+  },
+  "rs17642714": {
+    "coord": "17:48726132",
+    "counted_allele": "T"
+  },
+  "rs4471745": {
+    "coord": "17:53568884",
+    "counted_allele": "A"
+  },
+  "rs11652805": {
+    "coord": "17:62987151",
+    "counted_allele": "C"
+  },
+  "rs4833103": {
+    "coord": "4:38815502",
+    "counted_allele": "A"
+  },
+  "rs1229984": {
+    "coord": "4:100239319",
+    "counted_allele": "T"
+  },
+  "rs3811801": {
+    "coord": "4:100244319",
+    "counted_allele": "A"
+  },
+  "rs7657799": {
+    "coord": "4:105375423",
+    "counted_allele": "G"
+  },
+  "rs1800414": {
+    "coord": "15:28197037",
+    "counted_allele": "C"
+  },
+  "rs12913832": {
+    "coord": "15:28365618",
+    "counted_allele": "G"
+  },
+  "rs12439433": {
+    "coord": "15:36220035",
+    "counted_allele": "G"
+  },
+  "rs735480": {
+    "coord": "15:45152371",
+    "counted_allele": "C"
+  },
+  "rs1426654": {
+    "coord": "15:48426484",
+    "counted_allele": "A"
+  },
+  "rs12498138": {
+    "coord": "3:121459589",
+    "counted_allele": "A"
+  },
+  "rs1462906": {
+    "coord": "8:31896592",
+    "counted_allele": "T"
+  },
+  "rs6990312": {
+    "coord": "8:110602317",
+    "counted_allele": "T"
+  },
+  "rs2196051": {
+    "coord": "8:122124302",
+    "counted_allele": "A"
+  },
+  "rs1871534": {
+    "coord": "8:145639681",
+    "counted_allele": "C"
+  },
+  "rs7997709": {
+    "coord": "13:34847737",
+    "counted_allele": "C"
+  },
+  "rs1572018": {
+    "coord": "13:41715282",
+    "counted_allele": "C"
+  },
+  "rs2166624": {
+    "coord": "13:42579985",
+    "counted_allele": "A"
+  },
+  "rs7326934": {
+    "coord": "13:49070512",
+    "counted_allele": "C"
+  },
+  "rs9522149": {
+    "coord": "13:111827167",
+    "counted_allele": "C"
+  },
+  "rs870347": {
+    "coord": "5:6845035",
+    "counted_allele": "C"
+  },
+  "rs16891982": {
+    "coord": "5:33951693",
+    "counted_allele": "G"
+  },
+  "rs7722456": {
+    "coord": "5:170202984",
+    "counted_allele": "C"
+  },
+  "rs192655": {
+    "coord": "6:90518278",
+    "counted_allele": "G"
+  },
+  "rs3823159": {
+    "coord": "6:136482727",
+    "counted_allele": "G"
+  },
+  "rs200354": {
+    "coord": "14:99375321",
+    "counted_allele": "G"
+  },
+  "rs2024566": {
+    "coord": "22:41697338",
+    "counted_allele": "G"
+  },
+  "rs2042762": {
+    "coord": "18:35277622",
+    "counted_allele": "C"
+  },
+  "rs7226659": {
+    "coord": "18:40488279",
+    "counted_allele": "T"
+  },
+  "rs3916235": {
+    "coord": "18:67578931",
+    "counted_allele": "T"
+  },
+  "rs4891825": {
+    "coord": "18:67867663",
+    "counted_allele": "G"
+  },
+  "rs2238151": {
+    "coord": "12:112211833",
+    "counted_allele": "T"
+  },
+  "rs671": {
+    "coord": "12:112241766",
+    "counted_allele": "A"
+  },
+  "rs3737576": {
+    "coord": "1:101709563",
+    "counted_allele": "C"
+  },
+  "rs7554936": {
+    "coord": "1:151122489",
+    "counted_allele": "C"
+  },
+  "rs2814778": {
+    "coord": "1:159174683",
+    "counted_allele": "C"
+  },
+  "rs310644": {
+    "coord": "20:62159504",
+    "counted_allele": "C"
+  },
+  "rs3814134": {
+    "coord": "9:127267689",
+    "counted_allele": "G"
+  },
+  "rs459920": {
+    "coord": "16:89730827",
+    "counted_allele": "C"
+  },
+  "rs4918664": {
+    "coord": "10:94921065",
+    "counted_allele": "G"
+  },
+  "rs7251928": {
+    "coord": "19:4077096",
+    "counted_allele": "C"
+  },
+  "rs917115": {
+    "coord": "7:28172586",
+    "counted_allele": "T"
+  }
+}
