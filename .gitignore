@@ -19,5 +19,5 @@ data/*.nosex
 
 # Bỏ qua VCF trung gian
 data/raw_vcf/
-data/merged_55.vcf.gz*
-data/annotated_55.vcf.gz*
+data/merged_*.vcf.gz*
+data/annotated_*.vcf.gz*
